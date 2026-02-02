@@ -1,0 +1,1 @@
+WP_URL=https://example.com,WP_APP_USER=test,WP_APP_PASSWORD=test123
